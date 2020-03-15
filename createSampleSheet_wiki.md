@@ -1,12 +1,17 @@
 # Running method: createSampleSheet
-<br/> 
-| Argument  | Defaults                                     | Description     |
-|:---------:|:--------------------------------------------:|:---------------:|
-| `--bpm`   | **required by user**                         |                 |
-|`--gtcDir` | **required by user**                         |                 | 
-|`--outDir` | _optional, default=current working directory_|                 |
-|`--logName`| _optional, default=`gtcFuncs.log`_           |                 |
-|`--modDir` | _optional, default=current working directory_|                 |  
+<br/>  
+
+
+| Argument             | Defaults                                     | Description     |
+|:--------------------:|:--------------------------------------------:|:---------------:|
+| `--bpm`              | **required by user**                         |                 |
+|`--gtcDir`            | **required by user**                         |                 | 
+|`--config`            |**required by user**                          |                 |
+|`--outDir`            | _optional, default=current working directory_|                 |
+|`--logName`           | _optional, default=`gtcFuncs.log`_           |                 |
+|`--modDir`            | _optional, default=current working directory_|                 |
+|`--sampleSheetUpdates`|_optional, default=`None`_                    |                 |
+|`--fileOutName`       |_optional, default=`sampleSheet.csv`_         |                 | 
 
 
 The minimum command required to manipulate gtc files is the following:
