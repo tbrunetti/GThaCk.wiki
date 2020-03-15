@@ -21,7 +21,10 @@ In addition to the requirement of arguments `--bpm` and `--gtcDir` the following
 
 <br/>  
 
-For more detailed information please read [manipulateGTCs wiki here](https://github.com/tbrunetti/GThaCk/wiki/manipulateGTCs_wiki).  Schematics and detailed use and images are listed.
+For more detailed information please read [manipulateGTCs wiki here](https://github.com/tbrunetti/GThaCk/wiki/manipulateGTCs_wiki).  Schematics and detailed images and use are listed.  
+
+<br/>  
+
 
 ### Arguments specific to method: createSampleSheet
 In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also required/possible arguments to add at run time:  
@@ -33,4 +36,4 @@ In addition to the requirement of arguments `--bpm` and `--gtcDir` the following
 
 <br/>
 
-
+For more detailed information please read [createSampleSheet wiki here](https://github.com/tbrunetti/GThaCk/wiki/createSampleSheet_wiki).  Schematics and detailed images and use are listed.
