@@ -1,5 +1,10 @@
 # Running method: manipulateGTCs
+
+### Overview of manipulateGTCs operations  
+
 <br/>  
+
+![schematic](https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs.png)
 
 All possible command line arguments for method manipulateGTCs:  
 
