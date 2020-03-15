@@ -19,7 +19,9 @@ In addition to the requirement of arguments `--bpm` and `--gtcDir` the following
 |`--updates`  | **required by user**     |             |
 |`--overrides`|_optional, default=`None`_|             |  
 
-<br/>
+<br/>  
+
+For more detailed information please read [manipulateGTCs wiki here](https://github.com/tbrunetti/GThaCk/wiki/manipulateGTCs_wiki).  Schematics and detailed use and images are listed.
 
 ### Arguments specific to method: createSampleSheet
 In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also required/possible arguments to add at run time:  
