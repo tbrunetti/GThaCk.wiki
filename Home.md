@@ -2,8 +2,8 @@
 
 ### Arguments available to all methods   
 The following arguments are either required or available to use by all four methods: _manipulateGTCs, createSampleSheet, getIntensities, sampleInformation_
-| Argument  | Defaults                                     | Description     |
-|:---------:|:--------------------------------------------:|:---------------:|
+| Argument  | Defaults                                     | Description        |
+|:---------:|:--------------------------------------------:|:------------------:|
 | `--bpm`   | **required by user**                         |Full path to bead pool manifest file (.bpm); must be same one used to generate gtc|
 |`--gtcDir` | **required by user**                         |Full path to location of directory/folder containing gtc files to process (files must end in .gtc) -- will not recursively go into subdirectories| 
 |`--outDir` | _optional, default=current working directory_|Full path to directory or folder to output results.  If it path does not exist, program will attempt to create it|
@@ -14,8 +14,8 @@ The following arguments are either required or available to use by all four meth
 
 ### Arguments specific to method: manipulateGTCs
 In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also required/possible arguments to add at run time:  
-| Argument    | Defaults                 | Description |
-|:-----------:|:------------------------:|:-----------:|
+| Argument    | Defaults                 | Description      |
+|:-----------:|:------------------------:|:----------------:|
 |`--updates`  | **required by user**     |Full path to file containing snps and/or metadata to update. An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/example_gtcManipulationFile_input.txt).|
 |`--overrides`|_optional, default=`None`_|a tab-delimited text file to temporary update the snp listed in the bpm file (not GTC!), one snp per line, of snp name and allele change.  Ex: rs12248560.1    [T/A], will update allele rs12248560.1 to have alleles T and A instead of what is listed on the bpm.  An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/override.txt).|  
 
@@ -28,8 +28,8 @@ For more detailed information please read [manipulateGTCs wiki here](https://git
 
 ### Arguments specific to method: createSampleSheet
 In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also required/possible arguments to add at run time:  
-| Argument             | Defaults                            | Description |
-|:--------------------:|:-----------------------------------:|:-----------:|
+| Argument             | Defaults                            | Description      |
+|:--------------------:|:-----------------------------------:|:----------------:|
 |`--config`            |**required by user**                 |Path and name to configuration file. An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/sampleSheet.cfg).|
 |`--sampleSheetUpdates`|_optional, default=`None`_           |Path and name of samplesheet updates.  Tab-delimited with following headers required: patientName, DOB, sex, mrn, instrumentID. An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/example_sampleSheetUpdates.txt).|
 |`--fileOutName`       |_optional, default=`sampleSheet.csv`_|Name of final samplesheet file to output, will be created in directory --outDir|  
