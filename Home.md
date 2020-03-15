@@ -31,7 +31,7 @@ In addition to the requirement of arguments `--bpm` and `--gtcDir` the following
 | Argument             | Defaults                            | Description |
 |:--------------------:|:-----------------------------------:|:-----------:|
 |`--config`            |**required by user**                 |Path and name to configuration file. An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/sampleSheet.cfg).|
-|`--sampleSheetUpdates`|_optional, default=`None`_           |Path and name of samplesheet updates.  Tab-delimited with following headers required: patientName, DOB, sex, mrn, instrumentID. An example file can be found [here]().|
+|`--sampleSheetUpdates`|_optional, default=`None`_           |Path and name of samplesheet updates.  Tab-delimited with following headers required: patientName, DOB, sex, mrn, instrumentID. An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/example_sampleSheetUpdates.txt).|
 |`--fileOutName`       |_optional, default=`sampleSheet.csv`_|Name of final samplesheet file to output, will be created in directory --outDir|  
 
 <br/>
