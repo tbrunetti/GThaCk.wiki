@@ -1,6 +1,9 @@
 # Running method: createSampleSheet
 <br/>  
 
+All possible command line arguments for method manipulateGTCs:  
+
+<br/> 
 
 | Argument             | Defaults                                     | Description     |
 |:--------------------:|:--------------------------------------------:|:---------------:|
