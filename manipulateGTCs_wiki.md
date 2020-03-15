@@ -1,6 +1,22 @@
 # Running method: manipulateGTCs
 <br/>  
 
+All possible command line arguments for method manipulateGTCs:  
+
+<br/>  
+
+| Argument    | Defaults                                     | Description     |
+|:-----------:|:--------------------------------------------:|:---------------:|
+| `--bpm`     | **required by user**                         |                 |
+|`--gtcDir`   | **required by user**                         |                 | 
+|`--updates`  | **required by user**                         |                 |
+|`--overrides`|_optional, default=`None`_                    |                 |  
+|`--outDir`   | _optional, default=current working directory_|                 |
+|`--logName`  | _optional, default=`gtcFuncs.log`_           |                 |
+|`--modDir`   | _optional, default=current working directory_|                 |  
+
+<br/>  
+
 The minimum command required to manipulate gtc files is the following:  
 
 ```
