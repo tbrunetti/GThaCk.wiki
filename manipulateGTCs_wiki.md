@@ -3,7 +3,7 @@
 ### Overview of manipulateGTCs operations  
 
 <br/>  
-<img src="https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs.png" width="2000" height="800">
+<img src="https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs.png" width="2200" height="800">
 </img>
 
 All possible command line arguments for method manipulateGTCs:  
