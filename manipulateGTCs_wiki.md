@@ -3,8 +3,8 @@
 ### Overview of manipulateGTCs operations  
 
 <br/>  
-<img src="https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs.png" width="800" height="500">
-</img>
+
+[![](https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs.png)](https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs.png)
 
 All possible command line arguments for method manipulateGTCs:  
 
