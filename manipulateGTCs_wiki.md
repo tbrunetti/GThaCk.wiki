@@ -58,12 +58,19 @@ _For the 3rd column of data in the updates file:_
 
 [![](https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs_updateFile_thirdCol.png)](https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs_updateFile_thirdCol.png)  
 
+<br/>  
 
 
-Another option that is available exclusively to the method manipulateGTCs is the `--overrides` argument.  If a snp call needs to be updated in the bpm it can be made using this argument using an overrides file.  This **does not** create an updated bpm file, it is merely used so that a gtc can pass validation due to misrepresentation of a wrong allele(s).  The bpm file is updated within the scope of the running program, however, it will not write out a new bpm, only the original bpm will persist.  An example of an override file can be seen [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/override.txt) in [examples/override.txt](https://github.com/tbrunetti/GThaCk/blob/develop/examples/override.txt).
+### Teasing out the `--overrides` file  
+
+Another option that is available exclusively to the method manipulateGTCs is the `--overrides` argument.  If a snp call needs to be updated in the bpm it can be made using this argument using an overrides file.  This **does not** create an updated bpm file, it is merely used so that a gtc can pass validation due to misrepresentation of a wrong allele(s).  
+<br/>  
+
+The bpm file is updated within the scope of the running program, however, it will not write out a new bpm, only the original bpm will persist.  An example of an override file can be seen [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/override.txt).  
+<br/>  
+
 
 Here is an example of how that would look like on the command line:
 ```
 python3 gtcFuncs.py manipulateGTCs --bpm /path/to/manifest.bpm --gtcDir /path/to/gtcLocations/ --updates examples/example_gtcManipulationFile_input.txt --overrides examples/override.txt --outDir /path/to/output/Directory/
 ```
-
