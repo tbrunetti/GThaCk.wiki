@@ -43,6 +43,7 @@ _For the 2nd column of data in the updates file:_
 
 _For the 3rd column of data in the updates file:_  
 
+[![](https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs_updateFile_thirdCol.png)](https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs_updateFile_thirdCol.png)  
 
 _For sample update and metadata line:_
 *  first column = must start with the character ">" for each new sample directly followed by the name of the base gtc
