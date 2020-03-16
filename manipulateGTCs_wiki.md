@@ -26,7 +26,12 @@ The minimum command required to manipulate gtc files is the following:
 
 ```
 python3 gtcFuncs.py manipulateGTCs --bpm /path/to/manifest.bpm --gtcDir /path/to/gtcLocations/ --updates myUpdates.txt
-```     
+```  
+<br/>  
+
+
+### Teasing out the `--updates` file
+ 
 
 _For sample update and metadata line:_
 *  first column = must start with the character ">" for each new sample directly followed by the name of the base gtc
