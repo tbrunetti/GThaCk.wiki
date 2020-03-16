@@ -66,7 +66,7 @@ _For the 3rd column of data in the updates file:_
 Another option that is available exclusively to the method manipulateGTCs is the `--overrides` argument.  If a snp call needs to be updated in the bpm it can be made using this argument using an overrides file.  This **does not** create an updated bpm file, it is merely used so that a gtc can pass validation due to misrepresentation of a wrong allele(s).  
 <br/>  
 
-The bpm file is updated within the scope of the running program, however, it will not write out a new bpm, only the original bpm will persist.  An example of an override file can be seen [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/override.txt).  
+The bpm file is updated within the scope of the running program, however, it will not write out a new bpm, only the original bpm will persist.  This is a tab-delimited file and the braces "[]" surrounding the allele pair is **required** along with the forward slash "/" between the alleles.  An example of an override file can be seen [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/override.txt).  
 <br/>  
 
 
