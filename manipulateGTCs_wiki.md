@@ -30,8 +30,14 @@ python3 gtcFuncs.py manipulateGTCs --bpm /path/to/manifest.bpm --gtcDir /path/to
 <br/>  
 
 
-### Teasing out the `--updates` file
- 
+### Teasing out the `--updates` file  
+This is a tab-delimited file, please do not use spaces.  This means each tab indicates the next column.  
+
+_For the 1st column of data in the updates file:_  
+
+[![](https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs_updateFile_firstCol.png)](https://github.com/tbrunetti/GThaCk/blob/develop/examples/manipulateGTCs_updateFile_firstCol.png)   
+
+_For the 2nd column of data in the updates file:_    
 
 _For sample update and metadata line:_
 *  first column = must start with the character ">" for each new sample directly followed by the name of the base gtc
