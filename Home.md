@@ -16,7 +16,7 @@ The following arguments are either required or available to use by all four meth
 In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also required/possible arguments to add at run time:  
 | Argument    | Defaults                 | Description      |
 |:-----------:|:------------------------:|:----------------:|
-|`--updates`  | **required by user**     |Full path to file containing snps and/or metadata to update. An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/example_gtcManipulationFile_input.txt).|
+|`--updates`  | **required by user**     |Full path to file containing snps and/or metadata to update. An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/example_gtcManipulationFile_input.txt) or a detailed explanation can be found [here](https://github.com/tbrunetti/GThaCk/wiki/manipulateGTCs_wiki#teasing-out-the---updates-file).|
 |`--overrides`|_optional, default=`None`_|a tab-delimited text file to temporary update the snp listed in the bpm file (not GTC!), one snp per line, of snp name and allele change.  Ex: rs12248560.1    [T/A], will update allele rs12248560.1 to have alleles T and A instead of what is listed on the bpm.  An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/override.txt).|  
 
 <br/>  
