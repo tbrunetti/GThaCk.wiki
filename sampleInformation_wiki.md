@@ -1,1 +1,0 @@
-# Running method: sampleInformation
