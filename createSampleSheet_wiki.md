@@ -1,6 +1,5 @@
 # Running method: createSampleSheet
 <br/>  
-
 ## Overview of createSampleSheet operations
 ![](https://github.com/tbrunetti/GThaCk/blob/develop/examples/createSampleSheet.png)
 
