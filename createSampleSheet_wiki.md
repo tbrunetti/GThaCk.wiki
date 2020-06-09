@@ -1,6 +1,8 @@
 # Running method: createSampleSheet
 <br/>  
-## Overview of createSampleSheet operations
+
+## Overview of createSampleSheet operations  
+
 ![](https://github.com/tbrunetti/GThaCk/blob/develop/examples/createSampleSheet.png)
 
 All possible command line arguments for method createSampleSheet:  
