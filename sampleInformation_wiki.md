@@ -30,5 +30,5 @@ Additionally, `sampleInformation` generates a series of image files (.png) to su
 * The first plot (left) is the call rate summarized across all samples and dots are color-coded by gtc listed sex
 * The second plot (middle) is of the same data in the first plot, except now it is also annotated with mean and standard deviation lines.  The green line represents the mean, the blue line represents +/- 3 standard deviations from the mean, and the orange line represents +/- 6 standard deviations from the mean.
 * The third plot (right) removes samples that are more than 3 standard deviations from the mean and recalculates the box plot based off of the removed outliers.
-* The actual file can be view and downloaded [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/callRatePlots.png)
+* The actual file can be viewed and downloaded [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/callRatePlots.png)
 ![](https://github.com/tbrunetti/GThaCk/blob/develop/examples/callRatePlots.png)
