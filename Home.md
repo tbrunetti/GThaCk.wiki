@@ -17,11 +17,11 @@ In addition to the requirement of arguments `--bpm` and `--gtcDir` the following
 | Argument    | Defaults                 | Description      |
 |:-----------:|:------------------------:|:----------------:|
 |`--updates`  | **required by user**     |Full path to file containing snps and/or metadata to update. An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/example_gtcManipulationFile_input.txt) or a detailed explanation can be found [here](https://github.com/tbrunetti/GThaCk/wiki/manipulateGTCs_wiki#teasing-out-the---updates-file).|
-|`--overrides`|_optional, default=`None`_|a tab-delimited text file to temporary update the snp listed in the bpm file (not GTC!), one snp per line, of snp name and allele change.  Ex: rs12248560.1    [T/A], will update allele rs12248560.1 to have alleles T and A instead of what is listed on the bpm.  An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/override.txt).|  
+|`--overrides`|_optional, default=`None`_|a tab-delimited text file to temporarily update the snp listed in the bpm file (not GTC!), one snp per line, of snp name and allele change.  Ex: rs12248560.1    [T/A], will update allele rs12248560.1 to have alleles T and A instead of what is listed on the bpm.  An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/override.txt).|  
 
 <br/>  
 
-For more detailed information please read [manipulateGTCs wiki here](https://github.com/tbrunetti/GThaCk/wiki/manipulateGTCs_wiki).  Schematics and detailed images and use are listed.  
+For more detailed information please read the [manipulateGTCs wiki here](https://github.com/tbrunetti/GThaCk/wiki/manipulateGTCs_wiki).  Schematics and detailed images and use are listed.  
 
 <br/>  
 
@@ -36,4 +36,17 @@ In addition to the requirement of arguments `--bpm` and `--gtcDir` the following
 
 <br/>
 
-For more detailed information please read [createSampleSheet wiki here](https://github.com/tbrunetti/GThaCk/wiki/createSampleSheet_wiki).  Schematics and detailed images and use are listed.
+For more detailed information please read the [createSampleSheet wiki here](https://github.com/tbrunetti/GThaCk/wiki/createSampleSheet_wiki).  Schematics and detailed images and use are listed.
+
+
+### Arguments specific to method: sampleInformation
+In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also possible arguments to add at run time: 
+| Argument             | Defaults                            | Description      |
+|:--------------------:|:-----------------------------------:|:----------------:|
+|`--prefix`       |_optional, default=None_|string prefix to name image files, will be created in directory `--outDir`.  If nothing is provided the following png files will be created and overwritten: `callRatePlots.png`, `gc10Plots.png`, `logrDevPlots.png``|
+|`--fileOutName`       |_optional, default=`allSampleInfo.txt`_|Name of final tab-delimited file to output, will be created in directory `--outDir`|  
+
+<br/>
+
+For more detailed information please read the [sampleInformation wiki here](https://github.com/tbrunetti/GThaCk/wiki/sampleInformation_wiki).  Schematics and detailed images and use are listed.
+
