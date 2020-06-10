@@ -13,7 +13,7 @@ The following arguments are either required or available to use by all four meth
 <br/>
 
 ### Arguments specific to method: manipulateGTCs
-In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also required/possible arguments to add at run time:  
+In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also required/possible arguments to add at runtime specific to this method and an extension to the base argument options:  
 | Argument    | Defaults                 | Description      |
 |:-----------:|:------------------------:|:----------------:|
 |`--updates`  | **required by user**     |Full path to file containing snps and/or metadata to update. An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/example_gtcManipulationFile_input.txt) or a detailed explanation can be found [here](https://github.com/tbrunetti/GThaCk/wiki/manipulateGTCs_wiki#teasing-out-the---updates-file).|
@@ -27,7 +27,7 @@ For more detailed information please read the [manipulateGTCs wiki here](https:/
 
 
 ### Arguments specific to method: createSampleSheet
-In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also required/possible arguments to add at run time:  
+In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also required/possible arguments to add at runtime specific to this method and an extension to the base argument options::  
 | Argument             | Defaults                            | Description      |
 |:--------------------:|:-----------------------------------:|:----------------:|
 |`--config`            |**required by user**                 |Path and name to configuration file. An example file can be found [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/sampleSheet.cfg).|
@@ -40,10 +40,10 @@ For more detailed information please read the [createSampleSheet wiki here](http
 
 
 ### Arguments specific to method: sampleInformation
-In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also possible arguments to add at run time: 
+In addition to the requirement of arguments `--bpm` and `--gtcDir` the following are also possible arguments to add at runtime specific to this method and an extension to the base argument options:: 
 | Argument             | Defaults                            | Description      |
 |:--------------------:|:-----------------------------------:|:----------------:|
-|`--prefix`       |_optional, default=None_|string prefix to name image files, will be created in directory `--outDir`.  If nothing is provided the following png files will be created and overwritten: `callRatePlots.png`, `gc10Plots.png`, `logrDevPlots.png``|
+|`--prefix`       |_optional, default=None_|string prefix to name image files, will be created in directory `--outDir`.  If nothing is provided the following png files will be created and overwritten: `callRatePlots.png`, `gc10Plots.png`, `logrDevPlots.png`|
 |`--fileOutName`       |_optional, default=`allSampleInfo.txt`_|Name of final tab-delimited file to output, will be created in directory `--outDir`|  
 
 <br/>
