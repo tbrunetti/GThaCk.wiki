@@ -1,6 +1,6 @@
 # Running method: sampleInformation
 
-All possible command line arguments for method createSampleSheet:  
+All possible command line arguments for method sampleInformation  
 
 <br/> 
 
