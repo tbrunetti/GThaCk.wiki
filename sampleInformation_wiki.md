@@ -32,3 +32,9 @@ Additionally, `sampleInformation` generates a series of image files (.png) to su
 * The third plot (right) removes samples that are more than 3 standard deviations from the mean and recalculates the box plot based off of the removed outliers.
 * The actual file can be viewed and downloaded [here](https://github.com/tbrunetti/GThaCk/blob/develop/examples/callRatePlots.png)
 ![](https://github.com/tbrunetti/GThaCk/blob/develop/examples/callRatePlots.png)
+
+Here is an example for the gc10 plot generation (same methods applied as above except now using gc10 instead of call rate):
+![](https://github.com/tbrunetti/GThaCk/blob/develop/examples/gc10Plots.png)
+
+Here is an example for the logrDev plot generation (same methods applied as above except now using logrDev instead of call rate):
+![](https://github.com/tbrunetti/GThaCk/blob/develop/examples/logrDevPlots.png)
