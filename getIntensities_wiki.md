@@ -19,4 +19,4 @@ The minimum command required to get sample information from files is the followi
 ```
 python3 gtcFuncs.py getIntensities --bpm /path/to/manifest.bpm --gtcDir /path/to/gtcLocations/
 ```  
-This would create a tab-delimited text file call `acontrolProbeIntensityValues.txt` using all gtcs located in the argument following `--gtcDir` in  the current working directory, along with a log file called `gtcFuncs.log` in the current working directory.
+This would create a tab-delimited text file called `controlProbeIntensityValues.txt` using all gtcs located in the argument following `--gtcDir` in  the current working directory, along with a log file called `gtcFuncs.log` in the current working directory.
