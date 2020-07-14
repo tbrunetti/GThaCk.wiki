@@ -11,7 +11,7 @@ All possible command line arguments for method getIntensities
 |`--outDir`            | _optional, default=current working directory_|Full path to directory or folder to output results.  If it path does not exist, program will attempt to create it|
 |`--logName`           | _optional, default=`gtcFuncs.log`_           |Name of log file to output, will be created in directory `--outDir`|
 |`--modDir`            | _optional, default=current working directory_|Full path to module files .py from github; default is current working directory with modules folder appended|
-|`--prefix`       |_optional, default=None_|string prefix to name image files, will be created in directory `--outDir`.  If nothing is provided the following png files will be created and overwritten: `callRatePlots.png`, `gc10Plots.png`, `logrDevPlots.png`|
+|`--prefix`       |_optional, default=None_|string prefix to name image files, will be created in directory `--outDir`. |
 |`--fileOutName`       |_optional, default=`controlProbeIntensityValues.txt`_         |Name of final text file to output, will be created in directory `--outDir`| 
 
 
@@ -19,4 +19,4 @@ The minimum command required to get sample information from files is the followi
 ```
 python3 gtcFuncs.py getIntensities --bpm /path/to/manifest.bpm --gtcDir /path/to/gtcLocations/
 ```  
-This would create a tab-delimited text file called `controlProbeIntensityValues.txt` using all gtcs located in the argument following `--gtcDir` in  the current working directory, along with a log file called `gtcFuncs.log` in the current working directory.
+This would create a tab-delimited text file called `controlProbeIntensityValues.txt` using all gtcs located in the argument following `--gtcDir` in  the current working directory, along with a log file called `gtcFuncs.log` in the current working directory and an image for each control probe.  For an example of the output, please [click here](https://github.com/tbrunetti/GThaCk/tree/develop/examples/getIntensities_output).
