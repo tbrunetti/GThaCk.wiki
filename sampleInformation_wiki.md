@@ -12,7 +12,8 @@ All possible command line arguments for method sampleInformation
 |`--logName`           | _optional, default=`gtcFuncs.log`_           |Name of log file to output, will be created in directory `--outDir`|
 |`--modDir`            | _optional, default=current working directory_|Full path to module files .py from github; default is current working directory with modules folder appended|
 |`--prefix`       |_optional, default=None_|string prefix to name image files, will be created in directory `--outDir`.  If nothing is provided the following png files will be created and overwritten: `callRatePlots.png`, `gc10Plots.png`, `logrDevPlots.png`|
-|`--fileOutName`       |_optional, default=`allSampleInfo.txt`_         |Name of final text file to output, will be created in directory `--outDir`| 
+|`--fileOutName`       |_optional, default=`allSampleInfo.txt`_         |Name of final text file to output, will be created in directory `--outDir`|
+|`--recursive`       |_optional, `flag`_         |if flag is specified, gtc files will be found recursively from the base `--gtcDir`, otherwise, only gtcs listed in `--gtcDir` will be used|  
 
 
 The minimum command required to get sample information from files is the following:
