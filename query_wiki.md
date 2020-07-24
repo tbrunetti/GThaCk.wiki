@@ -1,5 +1,6 @@
 # Running method: query
 <br/>  
+COMING SOON!  Not yet implemented.
 
 ## Overview of query operations  
 
